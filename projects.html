@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+        <meta charset="utf-8">
+        <title>Projects</title>
+
+    </head>
+    <style>
+        *,*::before,::after{margin:0;padding:0;box-sizing: border-box;}
+        body{
+            background-color: #1a1a2e;
+            color:#f0f0f0;
+            font-family: "PlayFair Display",serif;
+        }
+        header{
+            background-color: #1a1a2e;
+            color: #f0f0f0;
+            padding:20px 40px;
+            border-bottom: 1px solid rgba(225,225,225,0.4);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1{
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 1.25px;
+        }
+        header nav a{
+            color:#f0f0f0;
+            text-decoration: none;
+            letter-spacing: 2px;
+            font-size: 17px;
+            margin-left: 32px;
+
+        }
+        header nav a:hover{
+            color:#0000ff;
+            text-decoration: none;
+        }
+        .back-link{
+            color:#f0f0f0;
+            opacity: 0.4;
+            font-size:13px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+        }
+        .page-label{
+            font-size: 38px;
+            color:#ED2939;
+            margin-right: 28px;
+            padding: 33px 48px;
+            font-weight: 700;
+        }
+        main{
+            font-weight: 900;
+            margin: 0 auto;
+            padding: 20px 40px 60px;
+        }
+        .proj-row{
+            background: rgba(225,225,225,0.07);
+            border: 1px solid rgba(225,225,225,0.4);
+            border-radius: 8px;
+            margin-bottom: 16px;
+            margin-top: 48px;
+            max-height: 200px;
+            display: grid;
+            grid-template-columns: 50px 1fr auto;
+            gap:16px;
+            align-items: start;
+        }
+        .proj-name{
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            margin-top: 48px;
+
+        }
+        .proj-desc{
+            font-size: 17px;
+            
+            color:rgb(233, 200, 200);
+            padding:20px 18px;
+            border-radius: 2px;
+            letter-spacing: 1px;
+
+        }
+        .proj-tag{
+            display:flex;
+            flex-wrap: wrap;
+            gap:6px
+        }
+        .tags{
+            font-size: 11px;
+            background: rgba(225,65,65,0.37);
+            color:#ED2939;
+            padding:3px 10px ;
+            border-radius: 2px;
+            letter-spacing: 1px;
+        }
+        .proj-link{
+            font-size: 14px;
+            color:rgba(225,225,225,0.35);
+            text-decoration: none;
+            
+
+        }
+        .proj-link:hover{color:#eb192a}
+    
+        
+    </style>
+    <header>
+        <h1>Jahnavi Gautam</h1>
+        <nav>
+            <a href="index.html#about">About</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+    <a href="index.html" class = "back-link" > -Back to Profile</a>
+    
+    <main>
+        <p class="page-label">Projects</p>
+        <div class="proj-row">
+            <p class="proj-name">01</p>
+            <div>
+                <p class="proj-name">AI Powered Expense Tracker</p>
+                <p class="proj-desc">ML-based expense categorization using a Naive Bayes classifier trained on labeled transaction data. Designed to reduce manual tracking and surface spending patterns automatically.</p>
+                <div class="proj-tag">
+                    <span class="tags">Python</span>
+                    <span class="tags">Scikit-learn</span>
+                    <span class="tags">Naive Bayes</span>
+                    <span class="tags">Machine Learning</span>
+                </div>
+            </div>
+            <a href="https://github.com/jahnavigautam009-gif" target="_blank" class="proj-link">GITHUB-</a>
+
+        </div>
+        <div class="proj-row">
+            <p class="proj-name">02</p>
+            <div>
+                <p class="proj-name">Digital Literacy Portfolio</p>
+                <p class="proj-desc">5-module academic project covering infographic design, GitHub and LinkedIn setup, coding platforms, email etiquette, and cybercrime awareness with a documented case study.</p>
+                <div class="proj-tag">
+                    <span class="tags">Canva</span>
+                    <snap class="tags">Github</snap>
+                    <snap class="tags">Research</snap>
+                    <snap class="tags">Digital Literacy</snap>
+                </div>
+            </div>
+            <a href="https://github.com/jahnavigautam009-gif" target="_blank" class="proj-link">GITHUB-</a>
+        </div>
+
+        
+        
+    </main>
+        
+
+    
+</html>
